@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Каталог мебели</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <div class="bar">
+    <div class="wrap">
+      <div class="row">
+        <input id="q" type="search" placeholder="Поиск по названию, например «Гуччи»" aria-label="Поиск">
+        <select id="cat" class="f" aria-label="Категория"></select>
+        <input id="min" class="num" type="number" inputmode="numeric" placeholder="Цена от" aria-label="Цена от">
+        <input id="max" class="num" type="number" inputmode="numeric" placeholder="Цена до" aria-label="Цена до">
+        <select id="sort" class="f" aria-label="Сортировка"></select>
+        <label class="chk"><input id="sale" type="checkbox">Со скидкой</label>
+        <button id="reset" class="reset" type="button">Сбросить</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div class="wrap">
+      <div class="info"><span id="count"></span></div>
+      <div id="grid" class="grid"></div>
+      <button id="more" class="more" type="button" hidden>Показать ещё</button>
+    </div>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
